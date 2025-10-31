@@ -1,5 +1,5 @@
 import React from 'react';
-import HomePage from "@/modules/home/HomePage";
+import HomePage from "@/features/home/HomePage";
 
 function Page(props) {
     return (

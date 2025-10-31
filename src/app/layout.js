@@ -1,6 +1,6 @@
 import "./globals.css";
 
-import Layout from "@/modules/layouts/Layout";
+import Layout from "@/shared/Layout";
 
 export default function RootLayout({children}) {
     return (
